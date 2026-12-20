@@ -57,3 +57,7 @@ Results come from one server, one model/task, FP32, and sequence length 64. Warm
 Asynchronous DistilBERT inference continues in the [Project 2 specification](docs/project2/PROJECT_SPEC.md), [progress log](docs/project2/PLAN.md), and [terminal handoff](docs/project2/RUNBOOK.md). Project 1 source and evidence remain preserved; new runs write to `results/project2/`.
 
 The [audited Project 2 results](results/project2/sessions/2026-10-25T113152.111380_0000_43aecc1c/analysis.md) include the 384-run comparison, short CUDA trace interpretation, setup costs and standalone figures.
+
+## CUDA Project 3
+
+[Padding-aware DistilBERT inference](docs/project3/README.md) compares dynamic padding, length bucketing, and FFN token compaction with PyTorch and CUDA C++. The [reproduction guide](docs/project3/REPRODUCE.md) covers setup and experiments, and the [selected results](results/project3/submission/) contain the raw measurements and profiling tables.

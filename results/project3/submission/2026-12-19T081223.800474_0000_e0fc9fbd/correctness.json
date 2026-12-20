@@ -1,0 +1,31 @@
+{
+  "batches": {
+    "64": {
+      "exact": {
+        "V3/gather": true,
+        "V3/scatter_and_padding": true,
+        "V4-a/gather": true,
+        "V4-a/scatter_and_padding": true,
+        "V4-b/gather": true,
+        "V4-b/scatter_and_padding": true,
+        "V4-c/gather": true,
+        "V4-c/scatter_and_padding": true
+      },
+      "passed": true
+    },
+    "8": {
+      "exact": {
+        "V3/gather": true,
+        "V3/scatter_and_padding": true,
+        "V4-a/gather": true,
+        "V4-a/scatter_and_padding": true,
+        "V4-b/gather": true,
+        "V4-b/scatter_and_padding": true,
+        "V4-c/gather": true,
+        "V4-c/scatter_and_padding": true
+      },
+      "passed": true
+    }
+  },
+  "passed": true
+}

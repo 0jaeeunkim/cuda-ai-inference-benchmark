@@ -1,0 +1,2 @@
+# Preserve the original CRLF bytes written by the CSV exporters.
+**/*.csv -text whitespace=cr-at-eol

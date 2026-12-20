@@ -1,0 +1,3 @@
+# Install torch==2.12.0+cu130 separately from the PyTorch cu130 wheel index.
+-r ../project2/requirements-hf.txt
+cuda-bindings==13.3.1

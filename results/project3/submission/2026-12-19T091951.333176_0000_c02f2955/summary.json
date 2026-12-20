@@ -1,0 +1,1720 @@
+{
+  "application_e2e_ms": null,
+  "interpretation": "Device duration sums are diagnostic. CPU preparation, launch gaps and other unattributed E2E costs cannot be inferred from these sums.",
+  "observed_deltas": {
+    "ffn_gemm_ms_saved_vs_v1": {
+      "P3": 51.50577099999999,
+      "P4": 51.54418399999998
+    },
+    "unexplained_e2e_cost_ms": null,
+    "v1_to_v2_w872_attention_and_projection": {
+      "attention": {
+        "saved_ms": 0.924700000000021,
+        "saved_pct": 15.88620890837194
+      },
+      "projection": {
+        "saved_ms": 6.335514999999996,
+        "saved_pct": 43.523946770040276
+      },
+      "qkv": {
+        "saved_ms": 19.09965700000002,
+        "saved_pct": 43.59655136411954
+      }
+    },
+    "v3_to_v4_compaction": {
+      "gpu_ms_saved": 0.5247109999999998,
+      "kernel_ms_saved": 0.2593329999999412
+    },
+    "window_gpu_ms_delta_vs_v4": {
+      "V2 (W128)": {
+        "Attention (ms)": -0.5753660000000096,
+        "Compaction incl. Restore Initialization (ms)": -0.998627,
+        "FFN GEMM + GELU (ms)": 29.707988000000014,
+        "Others incl. Residual Add + LayerNorm (ms)": -1.5871099999999991,
+        "Output Projection (ms)": -3.322718000000002,
+        "QKV Projection (ms)": -9.67509600000001,
+        "Total GPU Kernel Time (ms)": 13.508015
+      },
+      "V2 (W256)": {
+        "Attention (ms)": -0.9080550000000134,
+        "Compaction incl. Restore Initialization (ms)": -0.998627,
+        "FFN GEMM + GELU (ms)": 15.59601699999999,
+        "Others incl. Residual Add + LayerNorm (ms)": -2.2174520000000024,
+        "Output Projection (ms)": -4.796969000000008,
+        "QKV Projection (ms)": -14.133153000000014,
+        "Total GPU Kernel Time (ms)": -7.523132000000047
+      }
+    }
+  },
+  "profiles": {
+    "P1": {
+      "attribution_counts": {
+        "correlation": 1892
+      },
+      "categories": {
+        "attention": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 5.82077200000001,
+          "gpu_ratio_pct": 3.115503774186469,
+          "kernel_count": 492,
+          "kernel_ms": 5.82077200000001,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gather": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.0,
+          "gpu_ratio_pct": 0.0,
+          "kernel_count": 0,
+          "kernel_ms": 0.0,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gelu": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 6.562604999999997,
+          "gpu_ratio_pct": 3.5125616749797013,
+          "kernel_count": 84,
+          "kernel_ms": 6.562604999999997,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear1": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 55.294744999999985,
+          "gpu_ms": 55.294744999999985,
+          "gpu_ratio_pct": 29.595900121182904,
+          "kernel_count": 84,
+          "kernel_ms": 55.294744999999985,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear2": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 54.78895899999999,
+          "gpu_ms": 54.87004799999999,
+          "gpu_ratio_pct": 29.368585753537914,
+          "kernel_count": 84,
+          "kernel_ms": 54.78895899999999,
+          "memset_count": 84,
+          "memset_ms": 0.08108899999999995
+        },
+        "other": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 1.0665920000000002,
+          "gpu_ratio_pct": 0.5708815603011232,
+          "kernel_count": 336,
+          "kernel_ms": 1.0665920000000002,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "projection": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 14.556388999999996,
+          "gpu_ms": 14.556388999999996,
+          "gpu_ratio_pct": 7.79114606585283,
+          "kernel_count": 84,
+          "kernel_ms": 14.556388999999996,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "qkv": {
+          "gemm_kernel_count": 252,
+          "gemm_kernel_ms": 43.810018,
+          "gpu_ms": 43.810018,
+          "gpu_ratio_pct": 23.44882713601854,
+          "kernel_count": 252,
+          "kernel_ms": 43.810018,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "residual": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 4.851280000000004,
+          "gpu_ratio_pct": 2.596593913940508,
+          "kernel_count": 336,
+          "kernel_ms": 4.851280000000004,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "restore": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.0,
+          "gpu_ratio_pct": 0.0,
+          "kernel_count": 0,
+          "kernel_ms": 0.0,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        }
+      },
+      "compaction_device_copy_ms": {
+        "gather": 0.0,
+        "restore": 0.0
+      },
+      "custom_cuda": {
+        "attributed_in_trace": {},
+        "seen_in_trace": {},
+        "submitted": {}
+      },
+      "issues": [],
+      "kernel_count": 1752,
+      "kernel_streams": [
+        [
+          0,
+          13
+        ]
+      ],
+      "layout": {
+        "attention_slots": 44448,
+        "attention_slots_per_batch": [
+          2816,
+          3520,
+          3456,
+          3392,
+          3136,
+          3200,
+          3392,
+          3136,
+          3072,
+          3392,
+          3136,
+          3264,
+          3456,
+          2080
+        ],
+        "batch_sizes": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          40
+        ],
+        "ffn_input_tokens": 44448,
+        "ffn_tokens_per_batch": [
+          2816,
+          3520,
+          3456,
+          3392,
+          3136,
+          3200,
+          3392,
+          3136,
+          3072,
+          3392,
+          3136,
+          3264,
+          3456,
+          2080
+        ],
+        "matches_reference": true,
+        "valid_tokens": 21943
+      },
+      "ratio_denominator_ms": 186.832449,
+      "reference_condition": "b64/V1",
+      "reference_session": "2026-12-19T082508.343669_0000_3f4e54e4",
+      "restore_initialization": {
+        "kernel_ms": 0.0,
+        "memset_ms": 0.0
+      },
+      "total_kernel_ms": 186.75136,
+      "total_memset_ms": 0.08108899999999995,
+      "trace": "traces/P1.json",
+      "transfers": {
+        "D2H": {
+          "count": 28,
+          "ms": 0.012386000000000003
+        },
+        "H2D": {
+          "count": 28,
+          "ms": 0.090112
+        },
+        "other_copy": {
+          "count": 0,
+          "ms": 0.0
+        }
+      },
+      "uncertain_attribution_ms": 0.0,
+      "uncertain_attribution_pct": 0.0,
+      "unclassified_ms": 1.0665920000000002,
+      "unclassified_pct": 0.5708815603011232,
+      "variant": "V1",
+      "window": null
+    },
+    "P2": {
+      "attribution_counts": {
+        "correlation": 2036
+      },
+      "categories": {
+        "attention": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 4.896071999999989,
+          "gpu_ratio_pct": 4.768074889149966,
+          "kernel_count": 492,
+          "kernel_ms": 4.896071999999989,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gather": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.0,
+          "gpu_ratio_pct": 0.0,
+          "kernel_count": 0,
+          "kernel_ms": 0.0,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gelu": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 1.529764,
+          "gpu_ratio_pct": 1.4897716607773792,
+          "kernel_count": 84,
+          "kernel_ms": 1.529764,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear1": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 29.372705999999997,
+          "gpu_ms": 29.372705999999997,
+          "gpu_ratio_pct": 28.604820743033365,
+          "kernel_count": 84,
+          "kernel_ms": 29.372705999999997,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear2": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 30.397118000000003,
+          "gpu_ms": 30.436381,
+          "gpu_ratio_pct": 29.640688282913626,
+          "kernel_count": 84,
+          "kernel_ms": 30.397118000000003,
+          "memset_count": 84,
+          "memset_ms": 0.03926300000000002
+        },
+        "other": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.8732770000000005,
+          "gpu_ratio_pct": 0.850447079816683,
+          "kernel_count": 336,
+          "kernel_ms": 0.8732770000000005,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "projection": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 8.19729,
+          "gpu_ms": 8.220874,
+          "gpu_ratio_pct": 8.005957201255605,
+          "kernel_count": 84,
+          "kernel_ms": 8.19729,
+          "memset_count": 36,
+          "memset_ms": 0.023584
+        },
+        "qkv": {
+          "gemm_kernel_count": 252,
+          "gemm_kernel_ms": 24.65913099999998,
+          "gpu_ms": 24.71036099999998,
+          "gpu_ratio_pct": 24.064362571859814,
+          "kernel_count": 252,
+          "kernel_ms": 24.65913099999998,
+          "memset_count": 108,
+          "memset_ms": 0.051230000000000005
+        },
+        "residual": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 2.6450259999999997,
+          "gpu_ratio_pct": 2.575877571193562,
+          "kernel_count": 336,
+          "kernel_ms": 2.6450259999999997,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "restore": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.0,
+          "gpu_ratio_pct": 0.0,
+          "kernel_count": 0,
+          "kernel_ms": 0.0,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        }
+      },
+      "compaction_device_copy_ms": {
+        "gather": 0.0,
+        "restore": 0.0
+      },
+      "custom_cuda": {
+        "attributed_in_trace": {},
+        "seen_in_trace": {},
+        "submitted": {}
+      },
+      "issues": [],
+      "kernel_count": 1752,
+      "kernel_streams": [
+        [
+          0,
+          13
+        ]
+      ],
+      "layout": {
+        "attention_slots": 23512,
+        "attention_slots_per_batch": [
+          704,
+          896,
+          1024,
+          1216,
+          1280,
+          1472,
+          1600,
+          1728,
+          1856,
+          1984,
+          2240,
+          2496,
+          2816,
+          2200
+        ],
+        "batch_sizes": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          40
+        ],
+        "ffn_input_tokens": 23512,
+        "ffn_tokens_per_batch": [
+          704,
+          896,
+          1024,
+          1216,
+          1280,
+          1472,
+          1600,
+          1728,
+          1856,
+          1984,
+          2240,
+          2496,
+          2816,
+          2200
+        ],
+        "matches_reference": true,
+        "valid_tokens": 21943
+      },
+      "ratio_denominator_ms": 102.68446099999997,
+      "reference_condition": "b64/V2",
+      "reference_session": "2026-12-19T082508.343669_0000_3f4e54e4",
+      "restore_initialization": {
+        "kernel_ms": 0.0,
+        "memset_ms": 0.0
+      },
+      "total_kernel_ms": 102.57038399999998,
+      "total_memset_ms": 0.11407700000000003,
+      "trace": "traces/P2.json",
+      "transfers": {
+        "D2H": {
+          "count": 28,
+          "ms": 0.01683
+        },
+        "H2D": {
+          "count": 28,
+          "ms": 0.072768
+        },
+        "other_copy": {
+          "count": 0,
+          "ms": 0.0
+        }
+      },
+      "uncertain_attribution_ms": 0.0,
+      "uncertain_attribution_pct": 0.0,
+      "unclassified_ms": 0.8732770000000005,
+      "unclassified_pct": 0.850447079816683,
+      "variant": "V2",
+      "window": 872
+    },
+    "P3": {
+      "attribution_counts": {
+        "correlation": 2158
+      },
+      "categories": {
+        "attention": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 5.877907000000006,
+          "gpu_ratio_pct": 4.439276518496009,
+          "kernel_count": 492,
+          "kernel_ms": 5.877907000000006,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gather": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.43152499999999994,
+          "gpu_ratio_pct": 0.3259083207073519,
+          "kernel_count": 84,
+          "kernel_ms": 0.43152499999999994,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gelu": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 1.2562970000000004,
+          "gpu_ratio_pct": 0.9488155856084449,
+          "kernel_count": 84,
+          "kernel_ms": 1.2562970000000004,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear1": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 28.73568599999999,
+          "gpu_ms": 28.73568599999999,
+          "gpu_ratio_pct": 21.70256455276927,
+          "kernel_count": 84,
+          "kernel_ms": 28.73568599999999,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear2": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 29.842247000000004,
+          "gpu_ms": 29.890634000000006,
+          "gpu_ratio_pct": 22.57483652585152,
+          "kernel_count": 84,
+          "kernel_ms": 29.842247000000004,
+          "memset_count": 84,
+          "memset_ms": 0.04838700000000003
+        },
+        "other": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 1.0672020000000002,
+          "gpu_ratio_pct": 0.8060019968148483,
+          "kernel_count": 336,
+          "kernel_ms": 1.0672020000000002,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "projection": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 14.838302999999994,
+          "gpu_ms": 14.838302999999994,
+          "gpu_ratio_pct": 11.206596171431226,
+          "kernel_count": 84,
+          "kernel_ms": 14.838302999999994,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "qkv": {
+          "gemm_kernel_count": 252,
+          "gemm_kernel_ms": 44.29620899999999,
+          "gpu_ms": 44.29620899999999,
+          "gpu_ratio_pct": 33.454615813433485,
+          "kernel_count": 252,
+          "kernel_ms": 44.29620899999999,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "residual": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 4.921291999999998,
+          "gpu_ratio_pct": 3.7167951136794493,
+          "kernel_count": 336,
+          "kernel_ms": 4.921291999999998,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "restore": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 1.091813,
+          "gpu_ratio_pct": 0.8245894012084026,
+          "kernel_count": 168,
+          "kernel_ms": 1.091813,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        }
+      },
+      "compaction_device_copy_ms": {
+        "gather": 0.0,
+        "restore": 0.0
+      },
+      "custom_cuda": {
+        "attributed_in_trace": {},
+        "seen_in_trace": {},
+        "submitted": {}
+      },
+      "issues": [],
+      "kernel_count": 2004,
+      "kernel_streams": [
+        [
+          0,
+          13
+        ]
+      ],
+      "layout": {
+        "attention_slots": 44448,
+        "attention_slots_per_batch": [
+          2816,
+          3520,
+          3456,
+          3392,
+          3136,
+          3200,
+          3392,
+          3136,
+          3072,
+          3392,
+          3136,
+          3264,
+          3456,
+          2080
+        ],
+        "batch_sizes": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          40
+        ],
+        "ffn_input_tokens": 21943,
+        "ffn_tokens_per_batch": [
+          1570,
+          1613,
+          1597,
+          1666,
+          1542,
+          1553,
+          1662,
+          1684,
+          1617,
+          1509,
+          1616,
+          1624,
+          1682,
+          1008
+        ],
+        "matches_reference": true,
+        "valid_tokens": 21943
+      },
+      "ratio_denominator_ms": 132.40686799999997,
+      "reference_condition": "b64/V3",
+      "reference_session": "2026-12-19T082508.343669_0000_3f4e54e4",
+      "restore_initialization": {
+        "kernel_ms": 0.506369,
+        "memset_ms": 0.0
+      },
+      "total_kernel_ms": 132.35848099999998,
+      "total_memset_ms": 0.04838700000000003,
+      "trace": "traces/P3.json",
+      "transfers": {
+        "D2H": {
+          "count": 28,
+          "ms": 0.012799000000000001
+        },
+        "H2D": {
+          "count": 42,
+          "ms": 0.13875200000000004
+        },
+        "other_copy": {
+          "count": 0,
+          "ms": 0.0
+        }
+      },
+      "uncertain_attribution_ms": 0.0,
+      "uncertain_attribution_pct": 0.0,
+      "unclassified_ms": 1.0672020000000002,
+      "unclassified_pct": 0.8060019968148483,
+      "variant": "V3",
+      "window": null
+    },
+    "P4": {
+      "attribution_counts": {
+        "correlation": 2088
+      },
+      "categories": {
+        "attention": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 5.892485000000009,
+          "gpu_ratio_pct": 4.458914207548101,
+          "kernel_count": 492,
+          "kernel_ms": 5.892485000000009,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gather": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.41520199999999996,
+          "gpu_ratio_pct": 0.3141883427454434,
+          "kernel_count": 84,
+          "kernel_ms": 0.41520199999999996,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gelu": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 1.2549780000000004,
+          "gpu_ratio_pct": 0.9496569332565623,
+          "kernel_count": 84,
+          "kernel_ms": 1.2549780000000004,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear1": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 28.710867,
+          "gpu_ms": 28.710867,
+          "gpu_ratio_pct": 21.725858067915954,
+          "kernel_count": 84,
+          "kernel_ms": 28.710867,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear2": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 29.828653000000003,
+          "gpu_ms": 29.880175,
+          "gpu_ratio_pct": 22.610687482704392,
+          "kernel_count": 84,
+          "kernel_ms": 29.828653000000003,
+          "memset_count": 84,
+          "memset_ms": 0.05152200000000001
+        },
+        "other": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 1.0732600000000005,
+          "gpu_ratio_pct": 0.8121487390113119,
+          "kernel_count": 336,
+          "kernel_ms": 1.0732600000000005,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "projection": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 14.833926000000003,
+          "gpu_ms": 14.833926000000003,
+          "gpu_ratio_pct": 11.22501005859448,
+          "kernel_count": 84,
+          "kernel_ms": 14.833926000000003,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "qkv": {
+          "gemm_kernel_count": 252,
+          "gemm_kernel_ms": 44.31120000000002,
+          "gpu_ms": 44.31120000000002,
+          "gpu_ratio_pct": 33.530817513070495,
+          "kernel_count": 252,
+          "kernel_ms": 44.31120000000002,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "residual": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 5.195151999999999,
+          "gpu_ratio_pct": 3.9312339468275095,
+          "kernel_count": 336,
+          "kernel_ms": 5.195151999999999,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "restore": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.5834250000000001,
+          "gpu_ratio_pct": 0.44148470832573145,
+          "kernel_count": 84,
+          "kernel_ms": 0.5834250000000001,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        }
+      },
+      "compaction_device_copy_ms": {
+        "gather": 0.0,
+        "restore": 0.0
+      },
+      "custom_cuda": {
+        "attributed_in_trace": {
+          "gather_float4": 84,
+          "restore_float4": 84
+        },
+        "expected": {
+          "gather_float4": 84,
+          "restore_float4": 84
+        },
+        "seen_in_trace": {
+          "gather_float4": 84,
+          "restore_float4": 84
+        },
+        "submitted": {
+          "gather_float4": 84,
+          "restore_float4": 84
+        }
+      },
+      "issues": [],
+      "kernel_count": 1920,
+      "kernel_streams": [
+        [
+          0,
+          13
+        ]
+      ],
+      "layout": {
+        "attention_slots": 44448,
+        "attention_slots_per_batch": [
+          2816,
+          3520,
+          3456,
+          3392,
+          3136,
+          3200,
+          3392,
+          3136,
+          3072,
+          3392,
+          3136,
+          3264,
+          3456,
+          2080
+        ],
+        "batch_sizes": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          40
+        ],
+        "ffn_input_tokens": 21943,
+        "ffn_tokens_per_batch": [
+          1570,
+          1613,
+          1597,
+          1666,
+          1542,
+          1553,
+          1662,
+          1684,
+          1617,
+          1509,
+          1616,
+          1624,
+          1682,
+          1008
+        ],
+        "matches_reference": true,
+        "valid_tokens": 21943
+      },
+      "ratio_denominator_ms": 132.15067000000005,
+      "reference_condition": "b64/V4",
+      "reference_session": "2026-12-19T082508.343669_0000_3f4e54e4",
+      "restore_initialization": {
+        "kernel_ms": 0.0,
+        "memset_ms": 0.0
+      },
+      "total_kernel_ms": 132.09914800000004,
+      "total_memset_ms": 0.05152200000000001,
+      "trace": "traces/P4.json",
+      "transfers": {
+        "D2H": {
+          "count": 28,
+          "ms": 0.012031000000000003
+        },
+        "H2D": {
+          "count": 56,
+          "ms": 0.112929
+        },
+        "other_copy": {
+          "count": 0,
+          "ms": 0.0
+        }
+      },
+      "uncertain_attribution_ms": 0.0,
+      "uncertain_attribution_pct": 0.0,
+      "unclassified_ms": 1.0732600000000005,
+      "unclassified_pct": 0.8121487390113119,
+      "variant": "V4",
+      "window": null
+    },
+    "P5": {
+      "attribution_counts": {
+        "correlation": 2232
+      },
+      "categories": {
+        "attention": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 4.878695999999985,
+          "gpu_ratio_pct": 4.8729616935974285,
+          "kernel_count": 492,
+          "kernel_ms": 4.878695999999985,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gather": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.36595,
+          "gpu_ratio_pct": 0.36551987083679416,
+          "kernel_count": 84,
+          "kernel_ms": 0.36595,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gelu": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 1.3291839999999997,
+          "gpu_ratio_pct": 1.3276217078790362,
+          "kernel_count": 84,
+          "kernel_ms": 1.3291839999999997,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear1": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 27.936428999999997,
+          "gpu_ms": 27.936428999999997,
+          "gpu_ratio_pct": 27.903593167703978,
+          "kernel_count": 84,
+          "kernel_ms": 27.936428999999997,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear2": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 28.70264600000001,
+          "gpu_ms": 28.75435300000001,
+          "gpu_ratio_pct": 28.72055579875827,
+          "kernel_count": 84,
+          "kernel_ms": 28.70264600000001,
+          "memset_count": 84,
+          "memset_ms": 0.05170700000000002
+        },
+        "other": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.8739240000000003,
+          "gpu_ratio_pct": 0.8728968099499238,
+          "kernel_count": 336,
+          "kernel_ms": 0.8739240000000003,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "projection": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 8.179606,
+          "gpu_ms": 8.200117,
+          "gpu_ratio_pct": 8.190478772200029,
+          "kernel_count": 84,
+          "kernel_ms": 8.179606,
+          "memset_count": 36,
+          "memset_ms": 0.020511
+        },
+        "qkv": {
+          "gemm_kernel_count": 252,
+          "gemm_kernel_ms": 24.642056,
+          "gpu_ms": 24.726821,
+          "gpu_ratio_pct": 24.697757666688155,
+          "kernel_count": 252,
+          "kernel_ms": 24.642056,
+          "memset_count": 108,
+          "memset_ms": 0.08476499999999994
+        },
+        "residual": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 2.6904389999999982,
+          "gpu_ratio_pct": 2.6872767202466816,
+          "kernel_count": 336,
+          "kernel_ms": 2.6904389999999982,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "restore": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.361763,
+          "gpu_ratio_pct": 0.3613377921397217,
+          "kernel_count": 84,
+          "kernel_ms": 0.361763,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        }
+      },
+      "compaction_device_copy_ms": {
+        "gather": 0.0,
+        "restore": 0.0
+      },
+      "custom_cuda": {
+        "attributed_in_trace": {
+          "gather_float4": 84,
+          "restore_float4": 84
+        },
+        "expected": {
+          "gather_float4": 84,
+          "restore_float4": 84
+        },
+        "seen_in_trace": {
+          "gather_float4": 84,
+          "restore_float4": 84
+        },
+        "submitted": {
+          "gather_float4": 84,
+          "restore_float4": 84
+        }
+      },
+      "issues": [],
+      "kernel_count": 1920,
+      "kernel_streams": [
+        [
+          0,
+          13
+        ]
+      ],
+      "layout": {
+        "attention_slots": 23512,
+        "attention_slots_per_batch": [
+          704,
+          896,
+          1024,
+          1216,
+          1280,
+          1472,
+          1600,
+          1728,
+          1856,
+          1984,
+          2240,
+          2496,
+          2816,
+          2200
+        ],
+        "batch_sizes": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          40
+        ],
+        "ffn_input_tokens": 21943,
+        "ffn_tokens_per_batch": [
+          564,
+          787,
+          955,
+          1121,
+          1253,
+          1380,
+          1526,
+          1647,
+          1779,
+          1929,
+          2115,
+          2341,
+          2619,
+          1927
+        ],
+        "matches_reference": true,
+        "valid_tokens": 21943
+      },
+      "ratio_denominator_ms": 100.11767599999997,
+      "reference_condition": "b64/V5",
+      "reference_session": "2026-12-19T082508.343669_0000_3f4e54e4",
+      "restore_initialization": {
+        "kernel_ms": 0.0,
+        "memset_ms": 0.0
+      },
+      "total_kernel_ms": 99.96069299999998,
+      "total_memset_ms": 0.15698299999999996,
+      "trace": "traces/P5.json",
+      "transfers": {
+        "D2H": {
+          "count": 28,
+          "ms": 0.012447000000000001
+        },
+        "H2D": {
+          "count": 56,
+          "ms": 0.12588799999999997
+        },
+        "other_copy": {
+          "count": 0,
+          "ms": 0.0
+        }
+      },
+      "uncertain_attribution_ms": 0.0,
+      "uncertain_attribution_pct": 0.0,
+      "unclassified_ms": 0.8739240000000003,
+      "unclassified_pct": 0.8728968099499238,
+      "variant": "V5",
+      "window": 872
+    },
+    "P6": {
+      "attribution_counts": {
+        "correlation": 1952
+      },
+      "categories": {
+        "attention": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 5.317118999999999,
+          "gpu_ratio_pct": 3.6493843598230824,
+          "kernel_count": 480,
+          "kernel_ms": 5.317118999999999,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gather": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.0,
+          "gpu_ratio_pct": 0.0,
+          "kernel_count": 0,
+          "kernel_ms": 0.0,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gelu": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 4.028396000000001,
+          "gpu_ratio_pct": 2.764874240650599,
+          "kernel_count": 84,
+          "kernel_ms": 4.028396000000001,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear1": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 42.782311000000014,
+          "gpu_ms": 42.782311000000014,
+          "gpu_ratio_pct": 29.363476093066023,
+          "kernel_count": 84,
+          "kernel_ms": 42.782311000000014,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear2": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 42.69177900000001,
+          "gpu_ms": 42.74262800000001,
+          "gpu_ratio_pct": 29.336239817264996,
+          "kernel_count": 84,
+          "kernel_ms": 42.69177900000001,
+          "memset_count": 84,
+          "memset_ms": 0.050849000000000005
+        },
+        "other": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.9411270000000002,
+          "gpu_ratio_pct": 0.6459389294103103,
+          "kernel_count": 336,
+          "kernel_ms": 0.9411270000000002,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "projection": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 11.499816000000001,
+          "gpu_ms": 11.511208000000002,
+          "gpu_ratio_pct": 7.900673736636392,
+          "kernel_count": 84,
+          "kernel_ms": 11.499816000000001,
+          "memset_count": 18,
+          "memset_ms": 0.011392
+        },
+        "qkv": {
+          "gemm_kernel_count": 252,
+          "gemm_kernel_ms": 34.60644000000001,
+          "gpu_ms": 34.63610400000001,
+          "gpu_ratio_pct": 23.772357967313834,
+          "kernel_count": 252,
+          "kernel_ms": 34.60644000000001,
+          "memset_count": 54,
+          "memset_ms": 0.02966400000000002
+        },
+        "residual": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 3.7401750000000002,
+          "gpu_ratio_pct": 2.5670548558347672,
+          "kernel_count": 336,
+          "kernel_ms": 3.7401750000000002,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "restore": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.0,
+          "gpu_ratio_pct": 0.0,
+          "kernel_count": 0,
+          "kernel_ms": 0.0,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        }
+      },
+      "compaction_device_copy_ms": {
+        "gather": 0.0,
+        "restore": 0.0
+      },
+      "custom_cuda": {
+        "attributed_in_trace": {},
+        "seen_in_trace": {},
+        "submitted": {}
+      },
+      "issues": [],
+      "kernel_count": 1740,
+      "kernel_streams": [
+        [
+          0,
+          13
+        ]
+      ],
+      "layout": {
+        "attention_slots": 33584,
+        "attention_slots_per_batch": [
+          1600,
+          3520,
+          1536,
+          3456,
+          1408,
+          3200,
+          1600,
+          3392,
+          1600,
+          3392,
+          1536,
+          3264,
+          1920,
+          2160
+        ],
+        "batch_sizes": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          40
+        ],
+        "ffn_input_tokens": 33584,
+        "ffn_tokens_per_batch": [
+          1600,
+          3520,
+          1536,
+          3456,
+          1408,
+          3200,
+          1600,
+          3392,
+          1600,
+          3392,
+          1536,
+          3264,
+          1920,
+          2160
+        ],
+        "matches_reference": true,
+        "valid_tokens": 21943
+      },
+      "ratio_denominator_ms": 145.69906800000004,
+      "reference_condition": "V2/w128",
+      "reference_session": "2026-12-19T085748.847251_0000_b97a50eb",
+      "restore_initialization": {
+        "kernel_ms": 0.0,
+        "memset_ms": 0.0
+      },
+      "total_kernel_ms": 145.60716300000004,
+      "total_memset_ms": 0.09190500000000003,
+      "trace": "traces/P6.json",
+      "transfers": {
+        "D2H": {
+          "count": 28,
+          "ms": 0.012990000000000002
+        },
+        "H2D": {
+          "count": 28,
+          "ms": 0.09724799999999997
+        },
+        "other_copy": {
+          "count": 0,
+          "ms": 0.0
+        }
+      },
+      "uncertain_attribution_ms": 0.0,
+      "uncertain_attribution_pct": 0.0,
+      "unclassified_ms": 0.9411270000000002,
+      "unclassified_pct": 0.6459389294103103,
+      "variant": "V2",
+      "window": 128
+    },
+    "P7": {
+      "attribution_counts": {
+        "correlation": 1964
+      },
+      "categories": {
+        "attention": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 4.984429999999995,
+          "gpu_ratio_pct": 3.9974618627800282,
+          "kernel_count": 444,
+          "kernel_ms": 4.984429999999995,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gather": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.0,
+          "gpu_ratio_pct": 0.0,
+          "kernel_count": 0,
+          "kernel_ms": 0.0,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "gelu": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 2.7246129999999997,
+          "gpu_ratio_pct": 2.185111749655365,
+          "kernel_count": 84,
+          "kernel_ms": 2.7246129999999997,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear1": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 35.958292,
+          "gpu_ms": 35.958292,
+          "gpu_ratio_pct": 28.838182283773335,
+          "kernel_count": 84,
+          "kernel_ms": 35.958292,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "linear2": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 36.707609999999995,
+          "gpu_ms": 36.756570999999994,
+          "gpu_ratio_pct": 29.478393874337982,
+          "kernel_count": 84,
+          "kernel_ms": 36.707609999999995,
+          "memset_count": 84,
+          "memset_ms": 0.048960999999999984
+        },
+        "other": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.8956580000000005,
+          "gpu_ratio_pct": 0.718308552250476,
+          "kernel_count": 336,
+          "kernel_ms": 0.8956580000000005,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "projection": {
+          "gemm_kernel_count": 84,
+          "gemm_kernel_ms": 10.017245999999997,
+          "gpu_ms": 10.036956999999996,
+          "gpu_ratio_pct": 8.049536822838933,
+          "kernel_count": 84,
+          "kernel_ms": 10.017245999999997,
+          "memset_count": 30,
+          "memset_ms": 0.019710999999999996
+        },
+        "qkv": {
+          "gemm_kernel_count": 252,
+          "gemm_kernel_ms": 30.132865000000006,
+          "gpu_ms": 30.178047000000007,
+          "gpu_ratio_pct": 24.202484933218717,
+          "kernel_count": 252,
+          "kernel_ms": 30.132865000000006,
+          "memset_count": 90,
+          "memset_ms": 0.045182000000000035
+        },
+        "residual": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 3.1553019999999967,
+          "gpu_ratio_pct": 2.5305199211451557,
+          "kernel_count": 336,
+          "kernel_ms": 3.1553019999999967,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        },
+        "restore": {
+          "gemm_kernel_count": 0,
+          "gemm_kernel_ms": 0.0,
+          "gpu_ms": 0.0,
+          "gpu_ratio_pct": 0.0,
+          "kernel_count": 0,
+          "kernel_ms": 0.0,
+          "memset_count": 0,
+          "memset_ms": 0.0
+        }
+      },
+      "compaction_device_copy_ms": {
+        "gather": 0.0,
+        "restore": 0.0
+      },
+      "custom_cuda": {
+        "attributed_in_trace": {},
+        "seen_in_trace": {},
+        "submitted": {}
+      },
+      "issues": [],
+      "kernel_count": 1704,
+      "kernel_streams": [
+        [
+          0,
+          13
+        ]
+      ],
+      "layout": {
+        "attention_slots": 28528,
+        "attention_slots_per_batch": [
+          1088,
+          1536,
+          2048,
+          3520,
+          1152,
+          1536,
+          2048,
+          3392,
+          1088,
+          1600,
+          2048,
+          3392,
+          1920,
+          2160
+        ],
+        "batch_sizes": [
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          64,
+          40
+        ],
+        "ffn_input_tokens": 28528,
+        "ffn_tokens_per_batch": [
+          1088,
+          1536,
+          2048,
+          3520,
+          1152,
+          1536,
+          2048,
+          3392,
+          1088,
+          1600,
+          2048,
+          3392,
+          1920,
+          2160
+        ],
+        "matches_reference": true,
+        "valid_tokens": 21943
+      },
+      "ratio_denominator_ms": 124.68987,
+      "reference_condition": "V2/w256",
+      "reference_session": "2026-12-19T085748.847251_0000_b97a50eb",
+      "restore_initialization": {
+        "kernel_ms": 0.0,
+        "memset_ms": 0.0
+      },
+      "total_kernel_ms": 124.576016,
+      "total_memset_ms": 0.11385400000000001,
+      "trace": "traces/P7.json",
+      "transfers": {
+        "D2H": {
+          "count": 28,
+          "ms": 0.013856000000000002
+        },
+        "H2D": {
+          "count": 28,
+          "ms": 0.08492800000000002
+        },
+        "other_copy": {
+          "count": 0,
+          "ms": 0.0
+        }
+      },
+      "uncertain_attribution_ms": 0.0,
+      "uncertain_attribution_pct": 0.0,
+      "unclassified_ms": 0.8956580000000005,
+      "unclassified_pct": 0.718308552250476,
+      "variant": "V2",
+      "window": 256
+    }
+  },
+  "ratio_denominator": "sum of kernel and memset durations within one captured Application pass",
+  "status": "passed",
+  "tables": {
+    "compaction_overhead": [
+      {
+        "Metric": "FFN GEMM dispatch (ms)",
+        "V3": 58.577932999999994,
+        "V4": 58.53952
+      },
+      {
+        "Metric": "FFN GEMM + GELU (ms)",
+        "V3": 59.83423,
+        "V4": 59.794498000000004
+      },
+      {
+        "Metric": "FFN Linear 1 + GELU + Linear 2 (ms)",
+        "V3": 59.882616999999996,
+        "V4": 59.84602
+      },
+      {
+        "Metric": "Gather (ms)",
+        "V3": 0.43152499999999994,
+        "V4": 0.41520199999999996
+      },
+      {
+        "Metric": "Restore incl. initialization (ms)",
+        "V3": 1.091813,
+        "V4": 0.5834250000000001
+      },
+      {
+        "Metric": "Restore initialization outside restore kernel (ms)",
+        "V3": 0.506369,
+        "V4": 0.0
+      },
+      {
+        "Metric": "Total Compaction (ms)",
+        "V3": 1.5233379999999999,
+        "V4": 0.998627
+      },
+      {
+        "Metric": "Compaction / (kernel + memset + memcpy) (%)",
+        "V3": 1.1491823842588227,
+        "V4": 0.7549591712396303
+      },
+      {
+        "Metric": "FFN GEMM Savings vs V1 (ms)",
+        "V3": 51.50577099999999,
+        "V4": 51.54418399999998
+      },
+      {
+        "Metric": "FFN Linear + GELU Savings vs V1 (ms)",
+        "V3": 56.84478099999997,
+        "V4": 56.88137799999996
+      },
+      {
+        "Metric": "Net FFN + Compaction GPU Savings vs V1 (ms)",
+        "V3": 55.32144299999997,
+        "V4": 55.88275099999996
+      }
+    ],
+    "crossover": [
+      {
+        "Category": "QKV Projection (ms)",
+        "V2 (W128)": 34.63610400000001,
+        "V2 (W256)": 30.178047000000007,
+        "V4": 44.31120000000002
+      },
+      {
+        "Category": "Attention (ms)",
+        "V2 (W128)": 5.317118999999999,
+        "V2 (W256)": 4.984429999999995,
+        "V4": 5.892485000000009
+      },
+      {
+        "Category": "Output Projection (ms)",
+        "V2 (W128)": 11.511208000000002,
+        "V2 (W256)": 10.036956999999996,
+        "V4": 14.833926000000003
+      },
+      {
+        "Category": "FFN GEMM + GELU (ms)",
+        "V2 (W128)": 89.50248600000002,
+        "V2 (W256)": 75.390515,
+        "V4": 59.794498000000004
+      },
+      {
+        "Category": "Compaction incl. Restore Initialization (ms)",
+        "V2 (W128)": 0.0,
+        "V2 (W256)": 0.0,
+        "V4": 0.998627
+      },
+      {
+        "Category": "Others incl. Residual Add + LayerNorm (ms)",
+        "V2 (W128)": 4.6813020000000005,
+        "V2 (W256)": 4.050959999999997,
+        "V4": 6.268412
+      },
+      {
+        "Category": "Total GPU Kernel Time (ms)",
+        "V2 (W128)": 145.60716300000004,
+        "V2 (W256)": 124.576016,
+        "V4": 132.09914800000004
+      }
+    ],
+    "operator_time": [
+      {
+        "Category": "QKV Projection",
+        "V1": "43.810 (23.45%)",
+        "V2 (W872)": "24.710 (24.06%)",
+        "V3": "44.296 (33.45%)",
+        "V4": "44.311 (33.53%)",
+        "V5 (W872)": "24.727 (24.70%)"
+      },
+      {
+        "Category": "Attention / SDPA",
+        "V1": "5.821 (3.12%)",
+        "V2 (W872)": "4.896 (4.77%)",
+        "V3": "5.878 (4.44%)",
+        "V4": "5.892 (4.46%)",
+        "V5 (W872)": "4.879 (4.87%)"
+      },
+      {
+        "Category": "Output Projection",
+        "V1": "14.556 (7.79%)",
+        "V2 (W872)": "8.221 (8.01%)",
+        "V3": "14.838 (11.21%)",
+        "V4": "14.834 (11.23%)",
+        "V5 (W872)": "8.200 (8.19%)"
+      },
+      {
+        "Category": "FFN Linear 1",
+        "V1": "55.295 (29.60%)",
+        "V2 (W872)": "29.373 (28.60%)",
+        "V3": "28.736 (21.70%)",
+        "V4": "28.711 (21.73%)",
+        "V5 (W872)": "27.936 (27.90%)"
+      },
+      {
+        "Category": "GELU",
+        "V1": "6.563 (3.51%)",
+        "V2 (W872)": "1.530 (1.49%)",
+        "V3": "1.256 (0.95%)",
+        "V4": "1.255 (0.95%)",
+        "V5 (W872)": "1.329 (1.33%)"
+      },
+      {
+        "Category": "FFN Linear 2",
+        "V1": "54.870 (29.37%)",
+        "V2 (W872)": "30.436 (29.64%)",
+        "V3": "29.891 (22.57%)",
+        "V4": "29.880 (22.61%)",
+        "V5 (W872)": "28.754 (28.72%)"
+      },
+      {
+        "Category": "Residual Add + LayerNorm",
+        "V1": "4.851 (2.60%)",
+        "V2 (W872)": "2.645 (2.58%)",
+        "V3": "4.921 (3.72%)",
+        "V4": "5.195 (3.93%)",
+        "V5 (W872)": "2.690 (2.69%)"
+      },
+      {
+        "Category": "Gather",
+        "V1": "0.000 (0.00%)",
+        "V2 (W872)": "0.000 (0.00%)",
+        "V3": "0.432 (0.33%)",
+        "V4": "0.415 (0.31%)",
+        "V5 (W872)": "0.366 (0.37%)"
+      },
+      {
+        "Category": "Restore / Scatter / Zero Initialization",
+        "V1": "0.000 (0.00%)",
+        "V2 (W872)": "0.000 (0.00%)",
+        "V3": "1.092 (0.82%)",
+        "V4": "0.583 (0.44%)",
+        "V5 (W872)": "0.362 (0.36%)"
+      },
+      {
+        "Category": "Others / Unclassified",
+        "V1": "1.067 (0.57%)",
+        "V2 (W872)": "0.873 (0.85%)",
+        "V3": "1.067 (0.81%)",
+        "V4": "1.073 (0.81%)",
+        "V5 (W872)": "0.874 (0.87%)"
+      }
+    ]
+  }
+}

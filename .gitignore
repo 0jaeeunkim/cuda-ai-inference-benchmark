@@ -46,3 +46,13 @@ id_ed25519*
 # Local lecture material and large diagnostic traces
 /references/project2/
 /results/project2/**/traces/
+/results/project3/**/traces/
+/results/project3/**/kernel_events.csv
+
+# Project 3 generated runs and local working notes
+/results/project3/*
+!/results/project3/submission/
+/docs/project3/AGENTS_APPEND.md
+/docs/project3/CODEX_START.md
+/docs/project3/PLAN.md
+/docs/project3/RUNBOOK.md
