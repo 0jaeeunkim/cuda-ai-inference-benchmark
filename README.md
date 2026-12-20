@@ -1,5 +1,5 @@
 # CUDA-based DistilBERT Inference Optimization
-**CUDA 병렬 프로그래밍 개인 프로젝트 1–3 · 김재은 · 숭실대학교**
+**2026 Fall CUDA Track Project 1-3**
 
 DistilBERT의 Text Classification Inference를 대상으로 GPU 실행 성능을 분석하고, Batch 구성 방식과 Model 내부 연산을 최적화한 프로젝트이다. 최종 프로젝트에서는 Padding으로 발생하는 불필요한 FFN 연산을 제거하는 **FFN Token Compaction**을 구현하고, 데이터 이동에 사용되는 Gather/Restore 연산을 Custom CUDA Kernel로 최적화하였다.
 
