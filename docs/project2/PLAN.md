@@ -13,7 +13,7 @@
 - Next action: 관리 대화에서 [FINAL_HANDOFF.md](FINAL_HANDOFF.md) 검토·공유. 핵심 실험의 추가 필수 작업은 없음.
 - Active session_id: `2026-10-25T113152.111380_0000_43aecc1c` (completed/audited full); trace `aaaea78b1d90460c91df9e18816974a5_trace`.
 - Latest validated measurements: full 384/384 correctness 통과, max abs logits error 0.0. A/C speedup B=1/8/64: 1.1020×/1.0323×/1.0036×; A/D: 1.0993×/1.0342×/1.0048×. D의 짧은 B=8,N=19 trace에서 kernel overlap 1.408 μs 관찰.
-- Canonical repository: `/home/jekim/cuda/cuda-ai-inference-benchmark`. 인계 문서는 원래 workspace 상위 `docs/project2/`에 있었고 Git 저장소 안으로 복사함.
+- Canonical repository: 이 Git 저장소의 루트. 인계 문서는 원래 workspace 상위 `docs/project2/`에 있었고 Git 저장소 안으로 복사함.
 - Terminal commands/cache/output: [RUNBOOK.md](RUNBOOK.md).
 
 ## Milestones

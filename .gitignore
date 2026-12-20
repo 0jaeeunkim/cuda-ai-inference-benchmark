@@ -1,6 +1,7 @@
 # Local Python environments and caches
 .venv/
 venv/
+.conda/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -17,12 +18,16 @@ huggingface/
 **/huggingface/cache/
 **/datasets/cache/
 **/transformers/cache/
+*.safetensors
+pytorch_model*.bin
 
 # Local build/package artifacts
 build/
 dist/
 *.egg-info/
 *.whl
+*.o
+*.so
 *.log
 *.tmp
 *.temp
@@ -48,6 +53,12 @@ id_ed25519*
 /results/project2/**/traces/
 /results/project3/**/traces/
 /results/project3/**/kernel_events.csv
+*.nsys-rep
+*.ncu-rep
+
+# Archived Project 2 setup prompts kept locally
+/docs/project2/AGENTS_APPEND.md
+/docs/project2/CODEX_START.md
 
 # Project 3 generated runs and local working notes
 /results/project3/*

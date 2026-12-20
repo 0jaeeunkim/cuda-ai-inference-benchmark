@@ -286,3 +286,16 @@ Prefer concise progress reports over narration.
 - A checkpoint is an evidence gate, not a request for permission to continue routine work. Report blockers and hand over heavy commands when appropriate.
 - Never claim a measurement, overlap, or speedup before observing evidence. A slower optimized variant is a valid result.
 <!-- END CUDA PROJECT 2 SCOPE -->
+
+<!-- BEGIN CUDA PROJECT 3 SCOPE -->
+## Project 3 — 구현과 서버 실행 분리
+
+- 한국어로 짧게 응답한다. 현재 단계는 `docs/project3/PLAN.md`, 실험 정의는 `docs/project3/PROJECT_SPEC.md`, 사용자 실행 명령은 `docs/project3/RUNBOOK.md`에서 관리한다. 강의 검토와 주제 선정은 끝났다.
+- 공개 저장소에는 [재현 안내](docs/project3/REPRODUCE.md)와 [최종 결과 인덱스](results/project3/submission/README.md)를 제공한다.
+- 이 범위에서는 루트 5·6절의 smoke 허용보다 아래 역할 구분이 우선한다. Project 1·2의 실험별 제한은 각 프로젝트에만 적용된다. Project 3의 Dynamic Padding, Bucketing, Custom CUDA Kernel은 허용된다.
+- **Codex는 구현 담당이다.** 현재 단계의 소스, 검증 코드, CLI와 실행 안내만 만든다. 파일 읽기, Git 상태·diff 확인, 파일 편집은 가능하다. 사용자 로그가 있으면 필요한 부분만 읽고 오류를 수정한다. 다음 단계를 선행 구현하지 않는다.
+- **사용자가 서버 터미널에서 모든 실행을 담당한다.** 환경 점검 프로그램, 설치, 다운로드, 빌드·JIT, Python 실행, 문법 검사, 단위 테스트, CPU/GPU smoke, 모델 로딩, 정합성 검사, benchmark, profiling, 분석 스크립트를 Codex가 실행하지 않는다. 백그라운드 실행·폴링·대기도 하지 않는다.
+- 구현이 끝나면 코드와 명령이 일치하는지 정적으로 대조한다. PLAN에 '구현 완료 / 사용자 실행 전'으로 남기고 작업 경로, 현재 단계의 복사 가능한 명령 한 묶음, 예상 산출물, 돌려받을 파일만 안내한 뒤 응답을 끝낸다. 실행하지 않은 검사를 통과로 표시하지 않는다.
+- 사용자가 결과를 전달하면 해당 단계의 성공 여부만 확인한다. 실패 시 그 단계만 수정하고 최소 재실행 명령을 준다. 성공 후 사용자가 다음 단계 진행을 요청하면 한 단계만 구현한다. 전체 결과 해석, 그래프, 발표자료는 별도 요청 때 다룬다.
+- 루트의 Project 1 명세·계획·결과와 Project 2 파일은 보존한다. 새 파일은 `docs/project3/`, `src/project3_*`, `tests/test_project3_*`, `scripts/project3_*`, `results/project3/`를 사용한다. 결과 저장은 사용자 실행 시점에만 한다. 기존 변경을 덮어쓰거나 임의로 commit, push, merge하지 않는다.
+<!-- END CUDA PROJECT 3 SCOPE -->

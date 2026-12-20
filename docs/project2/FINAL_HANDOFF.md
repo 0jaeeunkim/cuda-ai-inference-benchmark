@@ -42,7 +42,7 @@ Protocol SHA256: `af20bd21bbe26d2bc71d9e3bf89ca6fd52695b08a8f130d12bfa91e10754fd
 
 ## 실행 환경과 명령
 
-작업 디렉터리: `/home/jekim/cuda/cuda-ai-inference-benchmark`.
+이 Git 저장소의 루트에서 실행한다.
 Conda `cuda-project2`: Python 3.10.20, PyTorch 2.12.0+cu130 / CUDA runtime 13.0, Transformers 5.16.1, Datasets 5.0.1, Tokenizers 0.23.2, HF Hub 1.32.0.
 RTX 5070 Ti (16 GB, SM 12.0), driver 595.99.02, Ryzen 7 9700X, CPU threads 8. FP32/highest, TF32 off, eval/inference_mode, S=64.
 Model/tokenizer revision `714eb0fa89d2f80546fda750413ed43d93601a13`; SST-2 validation revision `bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c`, 공개 row 순서 872개 유지.
@@ -52,12 +52,12 @@ Cache: 작업 디렉터리의 `.cache/huggingface/` (`hub/`, `datasets/`); 아�
 아래는 **재현용 기록**이다. 이번 최종 정리에서는 재실행하지 않았다. 세부 설치·감사·그림 재현 명령은 [RUNBOOK.md](RUNBOOK.md)에 있다.
 
 ```bash
-cd /home/jekim/cuda/cuda-ai-inference-benchmark
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode env
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode smoke
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode correctness
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode trace
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode full
+export PROJECT2_CONDA="${PROJECT2_CONDA:-$HOME/miniforge3/bin/conda}"
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode env
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode smoke
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode correctness
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode trace
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode full
 ```
 
 측정은 매번 새 `results/project2/sessions/<session_id>/`에 raw/metadata/correctness/summary를, trace는 `results/project2/diagnostics/<id>_trace/`에 저장한다. Full은 동일 source/protocol/환경/입력의 smoke·correctness gate를 요구한다.

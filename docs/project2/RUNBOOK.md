@@ -1,9 +1,9 @@
 # Project 2 — server terminal handoff
 
-All commands below run from:
+Run all commands from the repository root. Set the Conda executable to match the setup script.
 
 ```bash
-cd /home/jekim/cuda/cuda-ai-inference-benchmark
+export PROJECT2_CONDA="${PROJECT2_CONDA:-$HOME/miniforge3/bin/conda}"
 ```
 
 ## Current gate and environment choice
@@ -23,7 +23,7 @@ Results and figures: `results/project2/sessions/2026-10-25T113152.111380_0000_43
 and `report.html`. D showed 1.408 μs of H2D/kernel overlap in the single B=8,N=19 trace;
 its additional performance over C was small, and D was slower at B=1.
 
-Use user-local Miniforge 26.9.4-0 at `/home/jekim/miniforge3`, with the separate
+Use user-local Miniforge 26.9.4-0 at `$HOME/miniforge3`, with the separate
 Conda environment `cuda-project2`. No `conda init`, base activation or base package
 installation is required. Use `conda run` explicitly in every command.
 
@@ -79,8 +79,8 @@ existing incompatible or incomplete environment is preserved for inspection.
 bash scripts/project2_setup.sh install-conda
 ```
 
-Expected: `/home/jekim/miniforge3/bin/conda`; installer/checksum under
-`.cache/project2-installers/`. An existing prefix is not overwritten.
+Expected: the executable at `$PROJECT2_CONDA` and the installer and checksum under
+`.cache/project2-installers/`. The script reuses an existing installation.
 
 ## 2. Create the separate environment
 
@@ -115,7 +115,7 @@ correctness experiment or benchmark.
   `714eb0fa89d2f80546fda750413ed43d93601a13`.
 - Data: `nyu-mll/glue`, SST-2 validation, revision
   `bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c`.
-- `HF_HOME=/home/jekim/cuda/cuda-ai-inference-benchmark/.cache/huggingface`.
+- `HF_HOME` defaults to `.cache/huggingface` under the repository root.
 - Model/tokenizer cache: `$HF_HOME/hub`; dataset cache: `$HF_HOME/datasets`.
 - Expected evidence: `results/project2/cache_preparation.json`.
 
@@ -129,9 +129,9 @@ the failing stage and its error. Codex can then run the short checks in section 
 ## 5. M0–M2 short checks after installation (Codex may execute these)
 
 ```bash
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode env
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode smoke --variants ABC
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode smoke
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode env
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode smoke --variants ABC
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode smoke
 ```
 
 Expected:
@@ -157,7 +157,7 @@ and record, not a reason to relax correctness or copy the old metadata.
 ## 6. M3 full correctness (user only, after smoke succeeds)
 
 ```bash
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode correctness
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode correctness
 ```
 
 Expected: new `results/project2/sessions/<session_id>/`, 12 raw rows, all 872 logits
@@ -168,7 +168,7 @@ is a correctness gate rather than the 32-run performance experiment.
 ## 7. Separate short CUDA timeline (user only)
 
 ```bash
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode trace
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode trace
 ```
 
 Expected: `results/project2/diagnostics/<id>_trace/metadata.json` and
@@ -181,7 +181,7 @@ claim of observed overlap. No trace timing is added to benchmark raw data.
 ## 8. M4 full benchmark (user only, after M3 correctness passes)
 
 ```bash
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode full
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_pipeline.py --mode full
 ```
 
 Expected: new `results/project2/sessions/<session_id>/raw.csv` with exactly 384 rows
@@ -240,13 +240,13 @@ available. Codex will audit and interpret them without merging sessions.
 Run from the same repository root:
 
 ```bash
-/home/jekim/miniforge3/bin/conda run --no-capture-output -n cuda-project2 python src/project2_results_audit.py --session results/project2/sessions/2026-10-25T113152.111380_0000_43aecc1c
+"$PROJECT2_CONDA" run --no-capture-output -n cuda-project2 python src/project2_results_audit.py --session results/project2/sessions/2026-10-25T113152.111380_0000_43aecc1c
 python3 src/project2_trace_audit.py --trace-session results/project2/diagnostics/aaaea78b1d90460c91df9e18816974a5_trace --benchmark-session results/project2/sessions/2026-10-25T113152.111380_0000_43aecc1c
-python3 scripts/project2_report.py --session results/project2/sessions/2026-10-25T113152.111380_0000_43aecc1c --trace-session results/project2/diagnostics/aaaea78b1d90460c91df9e18816974a5_trace --node /home/jekim/.vscode-server/cli/servers/Stable-2a59476c9bfcb90b3ddc372c36762471b7dfad1c/server/node --vega .cache/project2-report/vega.min.js
+python3 scripts/project2_report.py --session results/project2/sessions/2026-10-25T113152.111380_0000_43aecc1c --trace-session results/project2/diagnostics/aaaea78b1d90460c91df9e18816974a5_trace --node "${PROJECT2_NODE:-$(command -v node)}" --vega .cache/project2-report/vega.min.js
 ```
 
-The last command uses the already present VS Code Node binary and a pinned Vega
-5.30.0 bundle (514,536 bytes), isolated under the ignored report cache. No Python
+The last command uses Node.js from `PATH` or an existing executable supplied in
+`PROJECT2_NODE`, plus a pinned Vega 5.30.0 bundle (514,536 bytes) in the report cache. No Python
 package was installed or upgraded for plotting. The bundle URL/hash, postprocessing
 source hashes and output hashes are recorded in `report_metadata.json`; the bundle
 URL is `https://cdn.jsdelivr.net/npm/vega@5.30.0/build/vega.min.js`. If it is missing,
