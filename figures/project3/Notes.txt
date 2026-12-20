@@ -1,0 +1,33 @@
+DistilBERT / SST-2 validation (872개) · Project 3
+
+PNG는 가로 3,000 px, SVG는 벡터 파일이다. Data의 CSV는 그래프에 사용한 값이다.
+01–02는 개념 예시, 03–07은 서버의 실험 결과다.
+
+01  FFN 입력 예시
+A, B, C, D의 유효 길이는 2, 6, 3, 7이고 B=2다. 오른쪽 수치는 두 배치가 한 FFN에서 처리하는 행 수의 합이다.
+
+02  Fused Restore 예시
+유효 행 5개와 패딩 행 3개에 대한 논리적인 출력 행 쓰기 횟수다. DRAM 트래픽을 측정한 값은 아니다.
+
+03  Application E2E speedup · M4-2
+같은 배치 크기에서 872개 처리 시간의 중앙값을 이용해 T(V0)/T(variant)로 계산했다. 조건별 20회.
+V0는 고정 길이, V1은 Dynamic Padding, V2는 Bucketing, V3는 PyTorch Compaction, V4는 CUDA Compaction(V4-c), V5는 V2와 V4-c의 조합이다.
+V2와 V5는 W=872다. 토큰화한 CPU 입력에서 원래 순서의 CPU logits까지 측정했다.
+
+04  Sorting Window · M4-3
+B=64. x축은 다섯 가지 정렬 조건을 순서대로 배치했다. 점은 20회 Application E2E 중앙값이다.
+V4는 정렬하지 않으므로 단일 기준값을 수평선으로 표시했다. 연결선은 추세를 읽기 위한 것이며 실측된 순위 역전 범위는 W=128–256이다.
+전체 정렬 조건은 M4-2와 별도 세션이므로 수치가 조금씩 다르다. W는 오프라인 정렬 범위다.
+
+05  Gather + Restore · M4-1
+FP32, L=64, padding 50%. CUDA Event로 Combined를 별도 측정했다. 각 측정값은 연속 100회 실행 시간의 호출당 평균이며 막대는 30개 측정값의 중앙값이다.
+V3는 PyTorch, V4-a는 scalar, V4-b는 float4, V4-c는 float4 + Fused Restore다. index 준비와 전송은 제외했다.
+
+06  GPU 활동 시간 · M4-4
+B=64, V2·V5는 W=872. 조건별 Kineto 캡처 1회의 kernel과 memset duration 합계다.
+FFN은 두 Linear와 GELU, Attention은 QKV Projection·SDPA·Output Projection, Compaction은 Gather·Restore와 해당 초기화 작업이다.
+Other는 Residual Add·LayerNorm과 나머지 활동이다. 막대는 Application E2E와 구분해서 해석한다.
+
+07  Compaction 세부 시간 · M4-4
+B=64의 V3·V4 비교다. Restore에는 초기화가 포함된다. Total은 Gather와 Restore의 합이다. 백분율은 V3 대비 GPU 활동 시간 변화율이다.
+이 그림은 06의 Compaction 부분만 확대했다. V3의 Compaction 비중은 kernel, memset, memcpy 합계 기준 약 1.15%다.

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="639" viewBox="0 0 1000 639">
+<rect x="0" y="0" width="1000" height="639" rx="0" fill="#fff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="131" y="6" width="391" height="58" rx="0" fill="#fff" stroke="#090909" stroke-width="1.8" stroke-dasharray="none"/>
+<rect x="147" y="19" width="33" height="32" rx="0" fill="#fff" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="194" y="47" font-size="34" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 194 47)">B = 8</text>
+<rect x="335" y="19" width="33" height="32" rx="0" fill="#090909" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="382" y="47" font-size="34" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 382 47)">B = 64</text>
+<line x1="131" y1="569" x2="986" y2="569" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="569" x2="131" y2="569" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="580" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 580)">0</text>
+<line x1="131" y1="474" x2="986" y2="474" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="474" x2="131" y2="474" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="485" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 485)">0.5</text>
+<line x1="131" y1="379" x2="986" y2="379" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="379" x2="131" y2="379" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="390" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 390)">1</text>
+<line x1="131" y1="284" x2="986" y2="284" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="284" x2="131" y2="284" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="295" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 295)">1.5</text>
+<line x1="131" y1="189" x2="986" y2="189" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="189" x2="131" y2="189" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="200" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 200)">2</text>
+<line x1="131" y1="94" x2="986" y2="94" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="94" x2="131" y2="94" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="105" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 105)">2.5</text>
+<rect x="131" y="78" width="855" height="491" rx="0" fill="none" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="44" y="323.5" font-size="39" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(-90 44 323.5)">E2E Speedup (×)</text>
+<rect x="158.25" y="379.0" width="40" height="190.0" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<rect x="206.25" y="379.0" width="40" height="190.0" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<line x1="202.25" y1="569" x2="202.25" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="202.25" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 202.25 618)">V0</text>
+<rect x="300.75" y="335.78016964714857" width="40" height="233.21983035285146" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<rect x="348.75" y="337.43110688272634" width="40" height="231.56889311727363" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<line x1="344.75" y1="569" x2="344.75" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="344.75" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 344.75 618)">V1</text>
+<rect x="443.25" y="269.23111985706663" width="40" height="299.76888014293337" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="482.25" y="253.23111985706663" font-size="31" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#BE2625" text-anchor="end" transform="rotate(0 482.25 253.23111985706663)">1.578×</text>
+<rect x="491.25" y="149.11906111440743" width="40" height="419.88093888559257" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<line x1="487.25" y1="569" x2="487.25" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="487.25" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 487.25 618)">V2</text>
+<rect x="585.75" y="323.0168853561047" width="40" height="245.9831146438953" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<rect x="633.75" y="239.62835653054202" width="40" height="329.371643469458" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<line x1="629.75" y1="569" x2="629.75" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="629.75" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 629.75 618)">V3</text>
+<rect x="728.25" y="322.61023958848375" width="40" height="246.38976041151625" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<rect x="776.25" y="239.22668965202183" width="40" height="329.77331034797817" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<line x1="772.25" y1="569" x2="772.25" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="772.25" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 772.25 618)">V4</text>
+<rect x="870.75" y="275.1225945689641" width="40" height="293.8774054310359" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<rect x="918.75" y="140.58331483474325" width="40" height="428.41668516525675" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="957.75" y="124.58331483474325" font-size="31" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#BE2625" text-anchor="end" transform="rotate(0 957.75 124.58331483474325)">2.255×</text>
+<line x1="914.75" y1="569" x2="914.75" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="914.75" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 914.75 618)">V5</text>
+</svg>

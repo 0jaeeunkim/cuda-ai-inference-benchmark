@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="639" viewBox="0 0 1000 639">
+<rect x="0" y="0" width="1000" height="639" rx="0" fill="#fff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="131" y="6" width="391" height="58" rx="0" fill="#fff" stroke="#090909" stroke-width="1.8" stroke-dasharray="none"/>
+<rect x="147" y="19" width="33" height="32" rx="0" fill="#fff" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="194" y="47" font-size="34" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 194 47)">B = 8</text>
+<rect x="335" y="19" width="33" height="32" rx="0" fill="#090909" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="382" y="47" font-size="34" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 382 47)">B = 64</text>
+<line x1="131" y1="569" x2="986" y2="569" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="569" x2="131" y2="569" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="580" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 580)">0</text>
+<line x1="131" y1="459" x2="986" y2="459" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="459" x2="131" y2="459" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="470" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 470)">5</text>
+<line x1="131" y1="349" x2="986" y2="349" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="349" x2="131" y2="349" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="360" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 360)">10</text>
+<line x1="131" y1="239" x2="986" y2="239" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="239" x2="131" y2="239" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="250" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 250)">15</text>
+<line x1="131" y1="129" x2="986" y2="129" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="123" y1="129" x2="131" y2="129" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="113" y="140" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 113 140)">20</text>
+<rect x="131" y="78" width="855" height="491" rx="0" fill="none" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="44" y="323.5" font-size="39" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(-90 44 323.5)">Combined Time (µs)</text>
+<rect x="171.875" y="340.1507296562195" width="60" height="228.84927034378052" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="201.875" y="316.1507296562195" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#BE2625" text-anchor="middle" transform="rotate(0 201.875 316.1507296562195)">10.40</text>
+<rect x="243.875" y="151.22880125045776" width="60" height="417.77119874954224" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<line x1="237.875" y1="569" x2="237.875" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="237.875" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 237.875 618)">V3</text>
+<rect x="385.625" y="211.5791895389557" width="60" height="357.4208104610443" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<rect x="457.625" y="165.8579113483429" width="60" height="403.1420886516571" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<line x1="451.625" y1="569" x2="451.625" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="451.625" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 451.625 618)">V4-a</text>
+<rect x="599.375" y="207.2812786102295" width="60" height="361.7187213897705" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<rect x="671.375" y="191.02240347862244" width="60" height="377.97759652137756" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<line x1="665.375" y1="569" x2="665.375" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="665.375" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 665.375 618)">V4-b</text>
+<rect x="813.125" y="247.81760239601135" width="60" height="321.18239760398865" rx="0" fill="#fff" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<rect x="885.125" y="250.79553031921387" width="60" height="318.20446968078613" rx="0" fill="#090909" stroke="#090909" stroke-width="2.1" stroke-dasharray="none"/>
+<text x="915.125" y="226.79553031921387" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#BE2625" text-anchor="middle" transform="rotate(0 915.125 226.79553031921387)">14.46</text>
+<line x1="879.125" y1="569" x2="879.125" y2="578" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="879.125" y="618" font-size="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 879.125 618)">V4-c</text>
+</svg>

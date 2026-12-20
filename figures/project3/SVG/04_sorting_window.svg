@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="639" viewBox="0 0 1000 639">
+<rect x="0" y="0" width="1000" height="639" rx="0" fill="#fff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="155" y="6" width="572" height="58" rx="0" fill="#fff" stroke="#090909" stroke-width="1.8" stroke-dasharray="none"/>
+<line x1="172" y1="35" x2="247" y2="35" stroke="#090909" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="209" cy="35" r="6.5" fill="#090909"/>
+<text x="265" y="47" font-size="34" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 265 47)">V2</text>
+<line x1="369" y1="35" x2="444" y2="35" stroke="#555555" stroke-width="4" stroke-dasharray="5 7"/>
+<text x="462" y="47" font-size="34" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 462 47)">V4</text>
+<line x1="564" y1="35" x2="639" y2="35" stroke="#BE2625" stroke-width="4" stroke-dasharray="15 6"/>
+<rect x="594" y="28" width="14" height="14" rx="0" fill="#BE2625" stroke="#BE2625" stroke-width="2" stroke-dasharray="none"/>
+<text x="657" y="47" font-size="34" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 657 47)">V5</text>
+<line x1="155" y1="515.0" x2="983" y2="515.0" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="147" y1="515.0" x2="155" y2="515.0" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="137" y="526.0" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 137 526.0)">100</text>
+<line x1="155" y1="433.4" x2="983" y2="433.4" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="147" y1="433.4" x2="155" y2="433.4" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="137" y="444.4" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 137 444.4)">120</text>
+<line x1="155" y1="351.8" x2="983" y2="351.8" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="147" y1="351.8" x2="155" y2="351.8" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="137" y="362.8" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 137 362.8)">140</text>
+<line x1="155" y1="270.2" x2="983" y2="270.2" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="147" y1="270.2" x2="155" y2="270.2" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="137" y="281.2" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 137 281.2)">160</text>
+<line x1="155" y1="188.60000000000002" x2="983" y2="188.60000000000002" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="147" y1="188.60000000000002" x2="155" y2="188.60000000000002" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="137" y="199.60000000000002" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 137 199.60000000000002)">180</text>
+<line x1="155" y1="107.0" x2="983" y2="107.0" stroke="#AAA" stroke-width="1.55" stroke-dasharray="none"/>
+<line x1="147" y1="107.0" x2="155" y2="107.0" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="137" y="118.0" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="end" transform="rotate(0 137 118.0)">200</text>
+<rect x="155" y="78" width="828" height="437" rx="0" fill="none" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="44" y="296.5" font-size="39" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(-90 44 296.5)">E2E Time (ms)</text>
+<line x1="214" y1="515" x2="214" y2="524" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="214" y="558" font-size="35" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 214 558)">64</text>
+<line x1="390" y1="515" x2="390" y2="524" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="390" y="558" font-size="35" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 390 558)">128</text>
+<line x1="566" y1="515" x2="566" y2="524" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="566" y="558" font-size="35" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 566 558)">256</text>
+<line x1="742" y1="515" x2="742" y2="524" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="742" y="558" font-size="35" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 742 558)">512</text>
+<line x1="918" y1="515" x2="918" y2="524" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="918" y="558" font-size="35" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 918 558)">872</text>
+<text x="569" y="618" font-size="41" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="middle" transform="rotate(0 569 618)">Sorting Window (W)</text>
+<line x1="155" y1="361.55251172" x2="983" y2="361.55251172" stroke="#555555" stroke-width="4" stroke-dasharray="6 7"/>
+<line x1="214" y1="123.23398339999994" x2="390" y2="308.34471356000006" stroke="#090909" stroke-width="4" stroke-dasharray="none"/>
+<line x1="390" y1="308.34471356000006" x2="566" y2="394.20474559999997" stroke="#090909" stroke-width="4" stroke-dasharray="none"/>
+<line x1="566" y1="394.20474559999997" x2="742" y2="455.59361288" stroke="#090909" stroke-width="4" stroke-dasharray="none"/>
+<line x1="742" y1="455.59361288" x2="918" y2="483.0334856" stroke="#090909" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="214" cy="123.23398339999994" r="6.5" fill="#090909"/>
+<circle cx="390" cy="308.34471356000006" r="6.5" fill="#090909"/>
+<circle cx="566" cy="394.20474559999997" r="6.5" fill="#090909"/>
+<circle cx="742" cy="455.59361288" r="6.5" fill="#090909"/>
+<circle cx="918" cy="483.0334856" r="6.5" fill="#090909"/>
+<line x1="214" y1="361.01816636" x2="390" y2="427.6083992" stroke="#BE2625" stroke-width="4" stroke-dasharray="14 7"/>
+<line x1="390" y1="427.6083992" x2="566" y2="458.82076028000006" stroke="#BE2625" stroke-width="4" stroke-dasharray="14 7"/>
+<line x1="566" y1="458.82076028000006" x2="742" y2="480.5077616" stroke="#BE2625" stroke-width="4" stroke-dasharray="14 7"/>
+<line x1="742" y1="480.5077616" x2="918" y2="491.15444204" stroke="#BE2625" stroke-width="4" stroke-dasharray="14 7"/>
+<rect x="208" y="355.01816636" width="12" height="12" rx="0" fill="#BE2625" stroke="#fff" stroke-width="1.2" stroke-dasharray="none"/>
+<rect x="384" y="421.6083992" width="12" height="12" rx="0" fill="#BE2625" stroke="#fff" stroke-width="1.2" stroke-dasharray="none"/>
+<rect x="560" y="452.82076028000006" width="12" height="12" rx="0" fill="#BE2625" stroke="#fff" stroke-width="1.2" stroke-dasharray="none"/>
+<rect x="736" y="474.5077616" width="12" height="12" rx="0" fill="#BE2625" stroke="#fff" stroke-width="1.2" stroke-dasharray="none"/>
+<rect x="912" y="485.15444204" width="12" height="12" rx="0" fill="#BE2625" stroke="#fff" stroke-width="1.2" stroke-dasharray="none"/>
+</svg>

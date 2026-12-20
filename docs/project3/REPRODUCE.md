@@ -49,6 +49,8 @@ bash scripts/project3_m4_2.sh benchmark --validation-session NEW_CORRECTNESS_SES
 bash scripts/project3_m4_3.sh
 ```
 
+### M4-4 Profiling
+
 M4-4 compares the profiled batch layout against the validation records for the original M4-2 and M4-3 sessions. On a fresh clone, copy the published reference records to the paths expected by the existing profiler. The command preserves any local copies already there.
 
 ```bash

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="404" viewBox="0 0 1500 404">
+<rect x="0" y="0" width="1500" height="404" rx="0" fill="white" stroke="none" stroke-width="0"/>
+<rect x="14" y="7" width="630" height="46" rx="0" fill="white" stroke="#090909" stroke-width="1.6"/>
+<rect x="25" y="15" width="31" height="30" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="2"/>
+<text x="65" y="39" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="normal" fill="#090909">Thread 0</text>
+<rect x="222" y="15" width="31" height="30" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="2"/>
+<text x="262" y="39" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="normal" fill="#090909">Thread 1</text>
+<rect x="419" y="15" width="31" height="30" rx="3" fill="#A9C7E4" stroke="#090909" stroke-width="2"/>
+<text x="459" y="39" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="normal" fill="#090909">Thread 191</text>
+<text x="982" y="43" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="bold" fill="#090909">768 FP32 Elements</text>
+<text x="1362" y="43" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="bold" fill="#090909">Per Thread</text>
+<rect x="6" y="65" width="1488" height="157" rx="6" fill="#F5F5F5" stroke="#ADB1B3" stroke-width="2.6"/>
+<rect x="6" y="237" width="1488" height="157" rx="6" fill="#F5F5F5" stroke="#ADB1B3" stroke-width="2.6"/>
+<line x1="210" y1="79" x2="210" y2="208" stroke="#ADB1B3" stroke-width="2.4"/>
+<line x1="1239" y1="79" x2="1239" y2="208" stroke="#ADB1B3" stroke-width="2.4"/>
+<line x1="210" y1="251" x2="210" y2="380" stroke="#ADB1B3" stroke-width="2.4"/>
+<line x1="1239" y1="251" x2="1239" y2="380" stroke="#ADB1B3" stroke-width="2.4"/>
+<text x="108" y="128" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="bold" fill="#090909">V4-a</text>
+<text x="108" y="167" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="29" font-weight="bold" fill="#090909">Scalar</text>
+<text x="108" y="300" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="bold" fill="#246D39">V4-b</text>
+<text x="108" y="339" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="29" font-weight="bold" fill="#246D39">Vectorized</text>
+<text x="343" y="111" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="28" font-weight="bold" fill="#090909">Pass 1</text>
+<rect x="225" y="130" width="56" height="61" rx="4" fill="#A3D4A6" stroke="#090909" stroke-width="2.3"/>
+<text x="253" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">0</text>
+<rect x="285" y="130" width="56" height="61" rx="4" fill="#FFDA69" stroke="#090909" stroke-width="2.3"/>
+<text x="313" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">1</text>
+<text x="370" y="170" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="bold" fill="#090909">…</text>
+<rect x="402" y="130" width="56" height="61" rx="4" fill="#A9C7E4" stroke="#090909" stroke-width="2.3"/>
+<text x="430" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">191</text>
+<line x1="469" y1="89" x2="469" y2="202" stroke="#ADB1B3" stroke-width="1.6"/>
+<text x="595" y="111" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="28" font-weight="bold" fill="#090909">Pass 2</text>
+<rect x="477" y="130" width="56" height="61" rx="4" fill="#A3D4A6" stroke="#090909" stroke-width="2.3"/>
+<text x="505" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">192</text>
+<rect x="537" y="130" width="56" height="61" rx="4" fill="#FFDA69" stroke="#090909" stroke-width="2.3"/>
+<text x="565" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">193</text>
+<text x="622" y="170" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="bold" fill="#090909">…</text>
+<rect x="654" y="130" width="56" height="61" rx="4" fill="#A9C7E4" stroke="#090909" stroke-width="2.3"/>
+<text x="682" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">383</text>
+<line x1="721" y1="89" x2="721" y2="202" stroke="#ADB1B3" stroke-width="1.6"/>
+<text x="847" y="111" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="28" font-weight="bold" fill="#090909">Pass 3</text>
+<rect x="729" y="130" width="56" height="61" rx="4" fill="#A3D4A6" stroke="#090909" stroke-width="2.3"/>
+<text x="757" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">384</text>
+<rect x="789" y="130" width="56" height="61" rx="4" fill="#FFDA69" stroke="#090909" stroke-width="2.3"/>
+<text x="817" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">385</text>
+<text x="874" y="170" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="bold" fill="#090909">…</text>
+<rect x="906" y="130" width="56" height="61" rx="4" fill="#A9C7E4" stroke="#090909" stroke-width="2.3"/>
+<text x="934" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">575</text>
+<line x1="973" y1="89" x2="973" y2="202" stroke="#ADB1B3" stroke-width="1.6"/>
+<text x="1099" y="111" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="28" font-weight="bold" fill="#090909">Pass 4</text>
+<rect x="981" y="130" width="56" height="61" rx="4" fill="#A3D4A6" stroke="#090909" stroke-width="2.3"/>
+<text x="1009" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">576</text>
+<rect x="1041" y="130" width="56" height="61" rx="4" fill="#FFDA69" stroke="#090909" stroke-width="2.3"/>
+<text x="1069" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">577</text>
+<text x="1126" y="170" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="bold" fill="#090909">…</text>
+<rect x="1158" y="130" width="56" height="61" rx="4" fill="#A9C7E4" stroke="#090909" stroke-width="2.3"/>
+<text x="1186" y="168" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">767</text>
+<text x="1365" y="143" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="37" font-weight="bold" fill="#090909">4 × 4 B</text>
+<text x="1365" y="178" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="normal" fill="#090909">float</text>
+<rect x="233" y="300" width="252" height="61" rx="5" fill="#A3D4A6" stroke="#090909" stroke-width="3.0"/>
+<line x1="296" y1="301" x2="296" y2="360" stroke="#090909" stroke-width="1.4"/>
+<line x1="359" y1="301" x2="359" y2="360" stroke="#090909" stroke-width="1.4"/>
+<line x1="422" y1="301" x2="422" y2="360" stroke="#090909" stroke-width="1.4"/>
+<text x="264.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">0</text>
+<text x="327.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">1</text>
+<text x="390.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">2</text>
+<text x="453.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">3</text>
+<text x="359" y="282" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="bold" fill="#090909">16 B</text>
+<rect x="507" y="300" width="252" height="61" rx="5" fill="#FFDA69" stroke="#090909" stroke-width="3.0"/>
+<line x1="570" y1="301" x2="570" y2="360" stroke="#090909" stroke-width="1.4"/>
+<line x1="633" y1="301" x2="633" y2="360" stroke="#090909" stroke-width="1.4"/>
+<line x1="696" y1="301" x2="696" y2="360" stroke="#090909" stroke-width="1.4"/>
+<text x="538.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">4</text>
+<text x="601.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">5</text>
+<text x="664.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">6</text>
+<text x="727.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">7</text>
+<text x="633" y="282" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="bold" fill="#090909">16 B</text>
+<rect x="971" y="300" width="252" height="61" rx="5" fill="#A9C7E4" stroke="#090909" stroke-width="3.0"/>
+<line x1="1034" y1="301" x2="1034" y2="360" stroke="#090909" stroke-width="1.4"/>
+<line x1="1097" y1="301" x2="1097" y2="360" stroke="#090909" stroke-width="1.4"/>
+<line x1="1160" y1="301" x2="1160" y2="360" stroke="#090909" stroke-width="1.4"/>
+<text x="1002.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">764</text>
+<text x="1065.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">765</text>
+<text x="1128.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">766</text>
+<text x="1191.5" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" fill="#090909">767</text>
+<text x="1097" y="282" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="27" font-weight="bold" fill="#090909">16 B</text>
+<text x="865" y="338" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="40" font-weight="bold" fill="#090909">…</text>
+<text x="1365" y="315" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="34" font-weight="bold" fill="#246D39">1 × 16 B</text>
+<text x="1365" y="350" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="25" font-weight="normal" fill="#246D39">float4</text>
+</svg>

@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="510" viewBox="0 0 1460 510">
+<rect x="0" y="0" width="1460" height="510" rx="0" fill="#fff" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="12" y="6" width="295" height="48" rx="0" fill="#fff" stroke="#090909" stroke-width="1.8" stroke-dasharray="none"/>
+<rect x="25" y="15" width="31" height="30" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="65" y="40" font-size="29" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 65 40)">Valid</text>
+<rect x="152" y="15" width="31" height="30" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="2" stroke-dasharray="none"/>
+<text x="192" y="40" font-size="29" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" fill="#090909" text-anchor="start" transform="rotate(0 192 40)">Padding</text>
+<text x="543" y="43" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 543 43)">Batch 1</text>
+<text x="1042" y="43" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1042 43)">Batch 2</text>
+<text x="1373" y="43" font-size="32" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1373 43)">FFN Rows</text>
+<rect x="6" y="67" width="1448" height="99" rx="5" fill="#F6F6F6" stroke="#ADB1B3" stroke-width="2.4" stroke-dasharray="none"/>
+<text x="20" y="127" font-size="31" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="start" transform="rotate(0 20 127)">Dynamic Padding</text>
+<rect x="342.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="357.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 357.5 126)">A</text>
+<rect x="375.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="390.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 390.5 126)">A</text>
+<rect x="408.5" y="86" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="441.5" y="86" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="474.5" y="86" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="507.5" y="86" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="548.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="563.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 563.5 126)">B</text>
+<rect x="581.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="596.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 596.5 126)">B</text>
+<rect x="614.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="629.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 629.5 126)">B</text>
+<rect x="647.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="662.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 662.5 126)">B</text>
+<rect x="680.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="695.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 695.5 126)">B</text>
+<rect x="713.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="728.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 728.5 126)">B</text>
+<rect x="808.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="823.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 823.5 126)">C</text>
+<rect x="841.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="856.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 856.5 126)">C</text>
+<rect x="874.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="889.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 889.5 126)">C</text>
+<rect x="907.5" y="86" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="940.5" y="86" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="973.5" y="86" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="1006.5" y="86" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="1047.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1062.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1062.5 126)">D</text>
+<rect x="1080.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1095.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1095.5 126)">D</text>
+<rect x="1113.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1128.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1128.5 126)">D</text>
+<rect x="1146.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1161.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1161.5 126)">D</text>
+<rect x="1179.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1194.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1194.5 126)">D</text>
+<rect x="1212.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1227.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1227.5 126)">D</text>
+<rect x="1245.5" y="86" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1260.5" y="126" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1260.5 126)">D</text>
+<line x1="1289" y1="81" x2="1289" y2="152" stroke="#ADB1B3" stroke-width="2" stroke-dasharray="none"/>
+<text x="1373" y="130" font-size="40" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1373 130)">26</text>
+<rect x="6" y="178" width="1448" height="99" rx="5" fill="#F6F6F6" stroke="#ADB1B3" stroke-width="2.4" stroke-dasharray="none"/>
+<text x="20" y="238" font-size="31" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="start" transform="rotate(0 20 238)">Bucketing</text>
+<rect x="441.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="456.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 456.5 237)">A</text>
+<rect x="474.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="489.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 489.5 237)">A</text>
+<rect x="507.5" y="197" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="548.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="563.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 563.5 237)">C</text>
+<rect x="581.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="596.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 596.5 237)">C</text>
+<rect x="614.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="629.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 629.5 237)">C</text>
+<rect x="808.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="823.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 823.5 237)">B</text>
+<rect x="841.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="856.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 856.5 237)">B</text>
+<rect x="874.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="889.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 889.5 237)">B</text>
+<rect x="907.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="922.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 922.5 237)">B</text>
+<rect x="940.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="955.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 955.5 237)">B</text>
+<rect x="973.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="988.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 988.5 237)">B</text>
+<rect x="1006.5" y="197" width="30" height="61" rx="3" fill="#FFDA69" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<rect x="1047.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1062.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1062.5 237)">D</text>
+<rect x="1080.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1095.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1095.5 237)">D</text>
+<rect x="1113.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1128.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1128.5 237)">D</text>
+<rect x="1146.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1161.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1161.5 237)">D</text>
+<rect x="1179.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1194.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1194.5 237)">D</text>
+<rect x="1212.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1227.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1227.5 237)">D</text>
+<rect x="1245.5" y="197" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1260.5" y="237" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1260.5 237)">D</text>
+<line x1="1289" y1="192" x2="1289" y2="263" stroke="#ADB1B3" stroke-width="2" stroke-dasharray="none"/>
+<text x="1373" y="241" font-size="40" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1373 241)">20</text>
+<rect x="6" y="289" width="1448" height="99" rx="5" fill="#F6F6F6" stroke="#ADB1B3" stroke-width="2.4" stroke-dasharray="none"/>
+<text x="20" y="349" font-size="31" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="start" transform="rotate(0 20 349)">Compaction</text>
+<rect x="412.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="427.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 427.5 348)">A</text>
+<rect x="445.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="460.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 460.5 348)">A</text>
+<rect x="478.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="493.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 493.5 348)">B</text>
+<rect x="511.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="526.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 526.5 348)">B</text>
+<rect x="544.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="559.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 559.5 348)">B</text>
+<rect x="577.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="592.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 592.5 348)">B</text>
+<rect x="610.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="625.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 625.5 348)">B</text>
+<rect x="643.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="658.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 658.5 348)">B</text>
+<rect x="878.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="893.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 893.5 348)">C</text>
+<rect x="911.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="926.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 926.5 348)">C</text>
+<rect x="944.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="959.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 959.5 348)">C</text>
+<rect x="977.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="992.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 992.5 348)">D</text>
+<rect x="1010.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1025.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1025.5 348)">D</text>
+<rect x="1043.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1058.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1058.5 348)">D</text>
+<rect x="1076.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1091.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1091.5 348)">D</text>
+<rect x="1109.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1124.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1124.5 348)">D</text>
+<rect x="1142.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1157.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1157.5 348)">D</text>
+<rect x="1175.5" y="308" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1190.5" y="348" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1190.5 348)">D</text>
+<line x1="1289" y1="303" x2="1289" y2="374" stroke="#ADB1B3" stroke-width="2" stroke-dasharray="none"/>
+<text x="1373" y="352" font-size="40" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#246D39" text-anchor="middle" transform="rotate(0 1373 352)">18</text>
+<rect x="6" y="400" width="1448" height="99" rx="5" fill="#F6F6F6" stroke="#ADB1B3" stroke-width="2.4" stroke-dasharray="none"/>
+<text x="20" y="460" font-size="31" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="start" transform="rotate(0 20 460)">Hybrid</text>
+<rect x="462.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="477.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 477.0 459)">A</text>
+<rect x="495.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="510.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 510.0 459)">A</text>
+<rect x="528.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="543.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 543.0 459)">C</text>
+<rect x="561.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="576.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 576.0 459)">C</text>
+<rect x="594.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="609.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 609.0 459)">C</text>
+<rect x="829.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="844.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 844.0 459)">B</text>
+<rect x="862.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="877.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 877.0 459)">B</text>
+<rect x="895.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="910.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 910.0 459)">B</text>
+<rect x="928.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="943.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 943.0 459)">B</text>
+<rect x="961.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="976.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 976.0 459)">B</text>
+<rect x="994.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1009.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1009.0 459)">B</text>
+<rect x="1027.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1042.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1042.0 459)">D</text>
+<rect x="1060.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1075.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1075.0 459)">D</text>
+<rect x="1093.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1108.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1108.0 459)">D</text>
+<rect x="1126.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1141.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1141.0 459)">D</text>
+<rect x="1159.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1174.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1174.0 459)">D</text>
+<rect x="1192.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1207.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1207.0 459)">D</text>
+<rect x="1225.0" y="419" width="30" height="61" rx="3" fill="#A3D4A6" stroke="#090909" stroke-width="1.9" stroke-dasharray="none"/>
+<text x="1240.0" y="459" font-size="27" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#090909" text-anchor="middle" transform="rotate(0 1240.0 459)">D</text>
+<line x1="1289" y1="414" x2="1289" y2="485" stroke="#ADB1B3" stroke-width="2" stroke-dasharray="none"/>
+<text x="1373" y="463" font-size="40" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" fill="#246D39" text-anchor="middle" transform="rotate(0 1373 463)">18</text>
+</svg>
